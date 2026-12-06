@@ -44,11 +44,3 @@ back to grinding leetcode *pain*
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-
-## 🚀 Featured Projects:
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**CODEL**](https://codel.space) | Real-time 1v1 multiplayer coding-battle game, live at codel.space (Hack the Change 2026) | TypeScript, Socket.IO, Node.js, AWS EC2 |
-| [**Silent Speak**](https://github.com/hamzabhatti006/Silent-Speak) | ASL learning web app that grades signs live from your webcam (Hack the Bias 2026) | Python, Flask, MediaPipe, OpenCV, TFLite, React, MySQL |
-| [**TabMind**](https://github.com/hamzabhatti006/CursorHacks2026) | Chrome extension that spots tab overload and gives you one clear next step (CursorHacks 2026) | JavaScript, Chrome MV3, FastAPI, Gemini |
