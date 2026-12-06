@@ -1,10 +1,11 @@
 ## 💫 About Me:
 
-Computer Science student at the University of Calgary who likes building things people actually use.
+CS student at UCalgary who's happiest when I'm building something.
 
-Most of my time goes into shipping apps, hackathon projects and games: a real-time multiplayer coding game, a pet-supply marketplace app for a client, live ASL recognition from a webcam, and Unreal Engine levels for a student game team. I like the whole loop of building something, breaking it, and figuring out why.
+Most of my free time goes into hackathons, side projects and game dev. I'll take a random idea, stay up way too late turning it into something real, then spend the next week fixing everything I broke along the way. Somewhere in there I usually learn something new.
 
-Currently looking for **Summer 2027 software engineering internships**, and grinding NeetCode in the meantime.
+Big on games, good food and figuring out how things work.
+back to grinding leetcode *pain*
 
 ## 🌐 Socials:
 
